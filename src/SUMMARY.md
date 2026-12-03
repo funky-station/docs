@@ -62,7 +62,6 @@ Design
       - [Resource Management Console](design-proposals/expected-gameplay/cargo/resource-management-console.md)
     - [Science]()
     - [Medical & Health](design-proposals/expected-gameplay/medical/medical-direction.md)
-      - [Condition-Based Medical](design-proposals/expected-gameplay/medical/condition-based-medical-system.md)
       - [CT Scanners](design-proposals/expected-gameplay/medical/scanner.md)
   - [Unexpected Gameplay](design-proposals/unexpected-gameplay/summary.md)
     - [Antag-Optional Design](design-proposals/unexpected-gameplay/antag-optional-design.md)
